@@ -1,0 +1,12 @@
+# Veritabanı verileri
+postgres-data/
+
+# Çevre değişkenleri (Şifrelerin, API anahtarların burada olacak)
+.env
+
+# Go'nun ürettiği binary dosyaları
+moneyflow
+
+# IDE klasörleri
+.vscode/
+.idea/
